@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <title>about istudio</title>
+        <style>
+            body{
+                font-family: 'Inter', sans-serif;
+                text-decoration: none;
+                color: rgb(58, 127, 94);
+                text-align: center;
+                background:linear-gradient(135deg,rgb(210, 220, 211),rgb(177, 208, 177)) ;
+            }
+             .about {
+        padding: 50px 20px;
+        max-width: 900px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      /* ===== Glass Cards ===== */
+      .card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+        padding:15px;
+        border-radius: 18px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        transition: 0.4s ease;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .card:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+      }
+
+      .card h2 {
+        margin-bottom: 5px;
+        color:#66a879;
+        font-size: 22px;
+      }
+
+      .card p {
+        font-size: 15px;
+        line-height: 1.7;
+        opacity: 0.9;
+      }
+
+           .back-home-btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #61ab7e;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        margin: 20px;
+        transition: 0.3s;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      }
+      .back-home-btn:hover {
+        background-color: #66a879;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+      }
+        </style>
+    </head>
+    <body>
+        <h1>About iSTUDIO</h1>
+         <div class="about">
+      <div class="card">
+        <h2><i class="fas fa-chart-line"></i>Home Interior Design</h2>
+        <p style="color:black">
+            The iSTUDIO is an interior design platform,which gives you the satisfaction of building the infrastructure of your home.</p>
+      </div>
+
+        <div class="card">
+        <h2><i class="fas fa-coins">Kitchen Interior Design</i></h2>
+        <p  style="color:black">We can give particular design for each model of home which is different for each home.</p></div>
+
+          <div class="card">
+        <h2><i class="fas fa-coins"></i>Personal Space Designs</h2>
+        <p style="color:black">This studio can give digital output by imaging using the AI models and different technology.
+            My team can try to give the actual and suitable outputs for your home with the suitable and comfortable
+            prices.</p>
+          </div>
+           
+          <div class="card">
+        <h2><i class="fas fa-coins"></i>Whole Home Designs</h2>
+        <p style="color:black">This studio can make whole home interior designs without including single packages with affordable
+            prices.Our team can make support to you give more outputs like designs for whole home.</p>
+          </div>
+
+        </div>
+          <div class="back">
+             <a href="index.html" class="back-home-btn">Back</a>
+         </div>
+    </body>
+    <div class="login-container">
+<footer class="copyright">
+    <p>&copy; 2026 iSTUDIO. All rights reserved.</p>
+</footer>
+    </div>
+</html>

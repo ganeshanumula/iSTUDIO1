@@ -1,0 +1,107 @@
+:root {
+    --primary-teal: #0d635d;
+    --text-dark: #1a1a1a;
+    --bg-light: #e8f3f2;
+}
+
+* 
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ceddce 0%, #c0c9c2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card Container */
+.login-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+h2 {
+  color: #40b374;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+p {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Input Fields */
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #257f25;
+}
+
+/* Button Styling */
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2e884a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.login-button:hover {
+  background-color: #54bd89;
+}
+
+/* Links */
+.footer-links {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.footer-links a {
+  color: #3a9f7c;
+  text-decoration: none;
+}
+
+.footer-links span {
+  display: block;
+  margin-top: 10px;
+  color: #51785a;
+}

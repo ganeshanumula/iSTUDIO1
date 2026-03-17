@@ -1,0 +1,186 @@
+:root {
+    --primary-teal: #0d635d;
+    --text-dark: #25422d;
+    --bg-light: #e8f3f2; /* Light teal gradient background */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #ceddce 0%, #c0c9c2 100%);
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 10%;
+}
+/* Logo Container Alignment */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between the image and the text */
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* Logo Image Sizing */
+.logo-img {
+  height: 40px; /* Adjust height to match your nav bar */
+  width: auto;  /* Maintains aspect ratio */
+  display: block;
+}
+
+/* Responsive fix: ensure logo doesn't get too big on mobile */
+@media (max-width: 768px) {
+  .logo-img {
+    height: 30px;
+  }
+}
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: var(--primary-teal);
+}
+
+/* Hero Section */
+.hero {
+    padding: 4rem 10%;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5rem;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.hero-text h1 span {
+    color: var(--primary-teal);
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border: 1px solid #ccc;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Image with Dark Box Effect */
+.hero-image-container {
+    position: relative;
+    width: 45%;
+}
+
+.image-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.image-wrapper img {
+    width: 100%;
+    display: block;
+    position: relative;
+    z-index: 3;
+}
+
+.accent-box {
+    position: absolute;
+    top: -10%;
+    right: -10%;
+    width: 100%;
+    height: 120%;
+    background-color: var(--primary-teal);
+    z-index: 1;
+}
+
+.slider-dots {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.slider-dots span {
+    width: 10px;
+    height: 10px;
+    border: 1px solid white;
+}
+
+.slider-dots span.active {
+    background: white;
+}
+
+/* Features Bar */
+.features {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    color: #444;
+}
+
+.feature-item .icon {
+    background: rgb(219, 224, 220);
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--primary-teal);
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+.copyright{
+    text-align: center;
+    font-family: 'Inter',sans-serif;
+}
